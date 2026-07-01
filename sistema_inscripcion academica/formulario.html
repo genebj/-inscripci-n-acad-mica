@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulación CGI</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Procesamiento CGI</h1>
+    <p>Simulación del procesamiento de datos de un formulario</p>
+</header>
+
+<nav>
+    <a href="index.html">Inicio</a>
+</nav>
+
+<main>
+
+    <section class="contenedor">
+
+        <h2>Inscripción recibida correctamente</h2>
+
+        <p>
+            La información del estudiante fue procesada correctamente mediante una
+            simulación de <strong>Common Gateway Interface (CGI)</strong>.
+        </p>
+
+        <table class="tabla">
+
+            <tr>
+                <th>Campo</th>
+                <th>Valor</th>
+            </tr>
+
+            <tr>
+                <td>Nombre</td>
+                <td>Juan Pérez</td>
+            </tr>
+
+            <tr>
+                <td>Matrícula</td>
+                <td>2026-0001</td>
+            </tr>
+
+            <tr>
+                <td>Carrera</td>
+                <td>Ingeniería en Software</td>
+            </tr>
+
+            <tr>
+                <td>Correo</td>
+                <td>juan@universidad.edu</td>
+            </tr>
+
+        </table>
+
+        <div style="text-align:center; margin-top:30px;">
+
+            <a href="index.html" class="boton">
+                Regresar al formulario
+            </a>
+
+        </div>
+
+    </section>
+
+    <section class="contenedor">
+
+        <h2>Modernización de Applets de Java</h2>
+
+        <p>
+            En el pasado, muchas universidades utilizaban Applets de Java para
+            realizar procesos de inscripción académica directamente desde el navegador.
+            Sin embargo, esta tecnología dejó de utilizarse debido a problemas de
+            seguridad y compatibilidad.
+        </p>
+
+        <h3>Solución moderna</h3>
+
+        <p>
+            Actualmente estas funciones se desarrollan utilizando HTML5, CSS3 y
+            JavaScript, permitiendo una mejor experiencia para el usuario y
+            compatibilidad con cualquier navegador moderno.
+        </p>
+
+        <div style="text-align:center; margin-top:25px;">
+
+            <button type="button" onclick="mostrarMensaje()">
+                Ver demostración
+            </button>
+
+        </div>
+
+        <p id="demoApplet"
+            style="margin-top:20px;
+                   text-align:center;
+                   font-weight:bold;
+                   color:green;">
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>ISO310 - Unidad 6 | Simulación CGI</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sistema de Inscripción Académica</title>
+
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <h1>Sistema de Inscripción Académica</h1>
+
+    <p>Universidad Tecnológica</p>
+
+</header>
+
+<nav>
+
+    <a href="#">Inicio</a>
+    <a href="#">Carreras</a>
+    <a href="#">Inscripción</a>
+    <a href="#">Contacto</a>
+
+</nav>
+
+<main>
+
+<section class="contenedor">
+
+<h2>Formulario de Inscripción</h2>
+
+<form id="formulario">
+
+   
+
+    <h2>Simulación CGI</h2>
+
+    <p>
+        Esta sección simula el procesamiento de un formulario mediante Common Gateway Interface (CGI).
+    </p>
+
+    <a href="formulario.html" class="boton">
+        Ver simulación CGI
+    </a>
+
+</form>
+
+
+<h2>Simulación JSP</h2>
+
+<p>
+
+Esta sección representa cómo un servidor Java procesa la información enviada desde un formulario HTML y genera una respuesta dinámica.
+
+</p>
+
+<a href="respuesta.jsp" class="boton">
+
+Ver simulación JSP
+
+</a>
+<label>Nombre completo</label>
+
+<input
+type="text"
+id="nombre"
+placeholder="Escriba su nombre">
+
+<label>Matrícula</label>
+
+<input
+type="text"
+id="matricula"
+placeholder="2026-0001">
+
+<label>Carrera</label>
+
+<select id="carrera">
+
+<option value="">Seleccione</option>
+
+<option>Ingeniería en Software</option>
+
+<option>Ingeniería Industrial</option>
+
+<option>Administración</option>
+
+<option>Mercadeo</option>
+
+</select>
+
+<label>Correo electrónico</label>
+
+
+<input
+type="email"
+id="correo"
+placeholder="correo@universidad.edu">
+
+<label>Teléfono</label>
+
+<input
+type="text"
+id="telefono"
+placeholder="809-555-1234">
+
+<button
+type="submit">
+
+Inscribirse
+
+</button>
+
+</form>
+
+<p id="mensaje"></p>
+<hr>
+
+<section id="materias">
+
+    <h2>Materias Disponibles</h2>
+
+    <button id="btnMaterias">
+        Mostrar materias
+    </button>
+
+    <div id="resultadoMaterias"></div>
+
+</section>
+
+</section>
+
+</main>
+
+<footer>
+
+©2026 Sistema de Inscripción Académica
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
